@@ -1,0 +1,5 @@
+During the PEN-200 learning path in my preparation for the OSCP exam, as I took the course I documented all the steps, including the tools I needed to install so that my environment was sharp.
+It doesn't mean that I used these during the exam, but I used them during my preparation, when I solved labs, Hack The Box machines, tryhackme etc...
+Something important to mention is that one should observe the tools that may or may not be used during the exam, this information is on the offensive security website. In the list below, not all tools can be used, that is, it is a list of tools that can help you in the preparation process, and that at the time of the exam, you are already familiar with what you can and cannot use. if you find it necessary, in addition, with this relationship I could, whenever it was necessary, create new Virtual Machines and know what to install.
+That way I hope you like it and that you test it kkk especially those who are preparing.
+Below we have the name and commands used for installation.
