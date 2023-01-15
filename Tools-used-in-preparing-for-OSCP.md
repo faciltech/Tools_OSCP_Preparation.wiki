@@ -1,5 +1,7 @@
-During the PEN-200 learning path in my preparation for the OSCP exam, as I took the course I documented all the steps, including the tools I needed to install so that my environment was sharp.
-It doesn't mean that I used these during the exam, but I used them during my preparation, when I solved labs, Hack The Box machines, tryhackme etc...
-Something important to mention is that one should observe the tools that may or may not be used during the exam, this information is on the offensive security website. In the list below, not all tools can be used, that is, it is a list of tools that can help you in the preparation process, and that at the time of the exam, you are already familiar with what you can and cannot use. if you find it necessary, in addition, with this relationship I could, whenever it was necessary, create new Virtual Machines and know what to install.
-That way I hope you like it and that you test it kkk especially those who are preparing.
-Below we have the name and commands used for installation.
+Durante o caminho de aprendizagem PEN-200 em minha preparação para o exame OSCP, a medida que fui realizando o curso fui documentando todos os passos, dentre eles documentei as ferramentas que precisei instalar para que meu ambiente estivesse afiado.
+
+Isso não significa que usei estas durante o exame, mas usei durante minha preparação, quando resolvi laboratórios, maquinas do Hack The Box, tryhackme etc ...
+
+Algo importante citar é que deve se observar as ferramentas que podem ser ou não utilizadas durante o exame, essa informação consta no site da [offensive security](https://help.offensive-security.com/hc/en-us/articles/360040165632). Na lista abaixo, nem todas as tools podem ser utilizadas, ou seja, é uma ralação de ferramentas que pode te ajudar no processo de preparação, e que no momento do exame, você já familiarizado com o que pode ou não, vai poder fazer uso se achar necessário, além disso, com essa relação pude sempre que se mostrou necessário, criar novas Maquinas Virtuais e saber o que instalar.
+
+Dessa forma espero que vocês gostem e que testem kkk principalmente quem esteja se preparando.
