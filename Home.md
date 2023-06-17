@@ -1,3 +1,5 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.credly.com%2Fbadges%2F7a3158d7-de12-4d6e-a0a0-2e77bfefa0df&psig=AOvVaw22cjnTnMg_--E6IKJfmOf9&ust=1687127321697000&source=images&cd=vfe&ved=0CA4QjRxqFwoTCLCy0Zety_8CFQAAAAAdAAAAABAD)
+
 Durante o caminho de aprendizagem PEN-200 em minha preparação para o exame OSCP, a medida que fui realizando o curso fui documentando todos os passos, dentre eles documentei as ferramentas que precisei instalar para que meu ambiente estivesse afiado.
 
 Isso não significa que usei estas durante o exame, mas usei durante minha preparação, quando resolvi laboratórios, maquinas do Hack The Box, tryhackme etc ...
