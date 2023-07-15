@@ -181,11 +181,3 @@ Plugins Instalados:
 * instalei no mozilla o  **wappalyze**r -> para analise de sites
 * instalei no mozilla o  **foxproxy** -> automatizar o burp Suit
 * instalei no mozilla o  **cookie-editor** -> ver os cookies
-
-## Estrutura da maquina.
-
-Modifiquei a senha padrão de `kali` para `S3nh@`
-Criei um outro usuário chamado `amaral` coloquei ele no grupo `sudors` com a senha padrao `Am@ral2022`
-OBS: Agora tudo que criar será dentro de `/home/amaral`
-
-Criei na raiz do usuario a medida que eu for criando vou atualizando este arquivo.
