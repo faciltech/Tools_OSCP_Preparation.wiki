@@ -1,7 +1,7 @@
 # Programas instalados no kali.
 
 Neste arquivo, vou nomear todos os programas e utilitários que instalei nessa maquina, viabilizando uma possibilidade futura de reinstala-los.
-
+Eu utilizei essa mesma maquina para realizar as certificações OSCP e DCPT.
 ### **1 - seclists:** Pacote com muitas wordlists
 ```txt
 apt install seclists 
