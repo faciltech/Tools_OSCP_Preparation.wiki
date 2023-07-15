@@ -28,13 +28,14 @@ sudo apt install pure-ftpd
 ```
 ### **7 - xsstrike:** - Script para encontrar vulnerabilidades de XSS
 https://github.com/s0md3v/XSStrike
-### **8 - msf-pattern_create**: - Quando executar esse comando, ele vai pedir para baixar e instalar, não vem como padrão nessa versão 2022.
-
+### **8 - msf-pattern_create**: 
+- Quando executar esse comando, ele vai pedir para baixar e instalar, não vem como padrão nessa versão 2022.
 ### **9 - Crowbar:**  - Brute Force em acesso remoto
 ```
 sudo apt install crowbar
 ```
-###  **10 - php-curl:**  - Precisamos desse modulo para utilizar em chamadas do curl (alguns exploits usam ele)
+###  **10 - php-curl:**  
+- Precisamos desse modulo para utilizar em chamadas do curl (alguns exploits usam ele)
 ```
 sudo apt-get install php-curl
 ```
@@ -46,9 +47,12 @@ apt install powercat
 ```
 sudo apt install masscan
 ```
-**13 - commix:**  - Serve para automatizar CMDi (comando injection)
+**13 - commix:**  - Serve para automatizar CMDi (comando injection).
+```
 sudo apt install commix
-**14 - Nessus:** Baixamos no site e instalamos com o dpkg
+```
+**14 - Nessus:** Baixamos no site e instalamos com o dpkg.
+
 **15 - Beef-xss:**  - Buscar por vulnerabilidades
 ```
 sudo apt install beef-xss
@@ -83,11 +87,17 @@ sudo apt update && sudo apt install rinetd
 sudo apt install powershell-empire
 ```
 **23 - Legion:** -> Programa para Enumeração
+
 **24 - Autorun:** -> Programa para Enumeração
+
 **25 - kerberoast:** -> Quebrar hash de tickts do AD
+
 **26 - Joomscan:** -> Scan de sistemas joomla
+
 **27 - WPScan:** -> Enumeração de CMS Wordpress
+
 **28 - html2text:** -> Reenderizar textos em html
+
 **29 - slapd:** criar um servidor LDAP não autorizado 
 ```
 sudo apt-get update && sudo apt-get -y install slapd ldap-utils && sudo systemctl enable slapd
@@ -119,20 +129,24 @@ apt install exiftool
 ```
 sudo apt install putty-tools
 ```
-**35 - BlooHound:** https://github.com/BloodHoundAD/BloodHound Programa para mapear rede AD - iniciar neo4j console
-**36 - Windows Exploit Suggester:** pip install wesng - Escalação de privilégio
-**37 - SSF:** https://securesocketfunneling.github.io/ssf/#download - Criar túnel entre (Tunelamento)
-**38 - Hoaxshell:** https://github.com/t3l3machus/hoaxshell - Receber um shell interativo
-Plugins Instalados
-instalei no mozilla o  **wappalyze**r -> para analise de sites
-instalei no mozilla o  **foxproxy** -> automatizar o burp Suit
-instalei no mozilla o  **cookie-editor** -> ver os cookies
+**35 - BlooHound:** https://github.com/BloodHoundAD/BloodHound Programa para mapear rede AD - iniciar neo4j console.
+
+**36 - Windows Exploit Suggester:** pip install wesng - Escalação de privilégio.
+
+**37 - SSF:** https://securesocketfunneling.github.io/ssf/#download - Criar túnel entre (Tunelamento).
+
+**38 - Hoaxshell:** https://github.com/t3l3machus/hoaxshell - Receber um shell interativo.
+
+Plugins Instalados:
+* instalei no mozilla o  **wappalyze**r -> para analise de sites
+* instalei no mozilla o  **foxproxy** -> automatizar o burp Suit
+* instalei no mozilla o  **cookie-editor** -> ver os cookies
 
 
-## Estrutura da maquina
+## Estrutura da maquina.
+
 Modifiquei a senha padrão de `kali` para `S3nh@`
 Criei um outro usuário chamado `amaral` coloquei ele no grupo `sudors` com a senha padrao `Am@ral2022`
->[!note]
->OBS: Agora tudo que criar será dentro de `/home/amaral`
+OBS: Agora tudo que criar será dentro de `/home/amaral`
 
-Criei na raiz do usuario a medida que eu for criando vou atualizando este arquivo
+Criei na raiz do usuario a medida que eu for criando vou atualizando este arquivo.
